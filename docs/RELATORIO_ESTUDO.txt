@@ -1,0 +1,44 @@
+DELIVERYFLOW - RELATÓRIO DE ESTUDO
+
+1. DESCRIÇÃO DO PROBLEMA
+Pequenas lojas e operações logísticas controlam entregas por WhatsApp, planilhas ou anotações. Isso gera perda de informações, atraso no acompanhamento e dificuldade para distribuir entregas entre motoristas.
+
+2. SOLUÇÃO
+O DeliveryFlow centraliza o processo de entrega. A loja cria a entrega, o motorista aceita e atualiza o status até a conclusão.
+
+3. SERVIÇOS LÓGICOS
+Auth Service: cadastro e login.
+Delivery Service: criação, aceite e status.
+Notification Service: mensagens internas.
+Frontend: interface da plataforma.
+
+4. ARQUITETURA LIMPA
+Domain: entidades e contratos.
+Application: casos de uso.
+Infrastructure: repositórios.
+Presentation: telas e rotas Next.js.
+
+5. SOLID
+SRP: classes com uma responsabilidade.
+OCP: novas estratégias podem ser adicionadas.
+LSP: repositórios concretos substituem contratos.
+ISP: interfaces específicas.
+DIP: casos de uso dependem de abstrações.
+
+6. DESIGN PATTERNS
+Repository Pattern.
+Strategy Pattern.
+Factory Pattern.
+DTO Pattern.
+
+7. TDD
+Testes com Vitest validam cadastro, login, criação de entrega, aceite, entrega concluída, prioridade e preço.
+
+8. BDD
+Cenário com Cucumber: loja cria entrega crítica, motorista aceita e marca como entregue.
+
+9. DOCKER
+Docker e Docker Compose padronizam o ambiente.
+
+10. DEPLOY
+Projeto pronto para Vercel com Next.js.
